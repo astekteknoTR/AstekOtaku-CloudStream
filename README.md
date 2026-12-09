@@ -4,6 +4,8 @@ Bu depo, [recloudstream/TestPlugins](https://github.com/recloudstream/TestPlugin
 
 ## Kapsam ve içerik politikası
 
+Bağımsız `AstekOtakuTest` eklentisi yayından kaldırılmıştır. Açık lisanslı test kaynağı yalnızca ana `AstekOtaku` eklentisinin içinde korunur.
+
 - Şu an yalnızca oynatma testi için Blender Foundation'ın **Big Buck Bunny** filmi bulunur. Film CC BY 3.0 lisanslıdır ve atıf gerektirir: `© copyright 2008, Blender Foundation / www.bigbuckbunny.org`. Lisans ayrıntısı: [resmî film sayfası](https://peach.blender.org/about/).
 - Test akışı Mux tarafından barındırılan HLS master playlist'tir: `https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8`. Eklenti sabit kalite URL'leri üretmez; oynatıcı master playlist'in sunduğu gerçek HLS varyantlarını kullanır.
 - Bu akışta Türkçe altyazı veya dublaj sunulmaz. Kod `loadLinks` altyazı callback'ini CloudStream API uyumluluğu için sağlar. Yeni anime sağlayıcıları sadece yasal dağıtım izni bulunan katalog ve yayınlara bağlanmalıdır.
