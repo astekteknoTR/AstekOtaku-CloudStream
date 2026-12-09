@@ -16,3 +16,8 @@ cloudstream {
     tvTypes = listOf("Anime")
     iconUrl = "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=%size%"
 }
+
+// The host app provides coroutines at runtime; compile against its Android API.
+dependencies {
+    add("compileOnly", "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+}
