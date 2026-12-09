@@ -1,0 +1,9 @@
+{
+  "name": "Anime",
+  "description": "AstekOtaku TR · Türkçe anime eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/external/plugins.json"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp"
+}
