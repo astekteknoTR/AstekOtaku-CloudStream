@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/external/Anizium.cs3",
+    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/external/Anizium.cs3?v=cab08f7b3ee7",
     "status": 3,
     "version": 3,
     "name": "Anizium",
@@ -107,5 +107,28 @@
     "description": "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin.",
     "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/FullHDFilmizlesene.cs3?v=66c941a5d408",
     "name": "FullHDFilmizlesene"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
+    "fileHash": "sha256-331757a959d698b91a73b04f6f47f8ddbaa28670490aabfdb414156e2db150f8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/astekteknoTR/AstekOtaku-CloudStream",
+    "fileSize": 24098,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "keyiflerolsun",
+      "inatchii",
+      "JustRelaxable",
+      "nikyokki"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 11,
+    "internalName": "AnimeciX",
+    "description": "AnimeciX, animeleri keşfedebileceğiniz ve animeler hakkında her şeyi öğrenebileceğiniz bir paylaşım platformudur.",
+    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/AnimeciX.cs3?v=331757a959d6",
+    "name": "AnimeciX"
   }
 ]
