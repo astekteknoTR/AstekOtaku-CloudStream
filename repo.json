@@ -1,6 +1,6 @@
 {
   "name": "AstekOtaku TR",
-  "description": "Türkçe CloudStream eklentileri; yalnızca izinli kaynaklar ve CC BY 3.0 test videosu.",
+  "description": "Kiraz çiçeklerinin altında, her hikâye yeni bir dünya. 💐",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/plugins.json"
