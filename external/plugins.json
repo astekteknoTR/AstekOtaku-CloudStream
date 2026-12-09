@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/external/Anizium.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
+    "fileSize": 136137,
+    "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
+    "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6"
+  }
+]
