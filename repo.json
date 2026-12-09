@@ -4,5 +4,6 @@
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/plugins.json"
-  ]
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp"
 }
