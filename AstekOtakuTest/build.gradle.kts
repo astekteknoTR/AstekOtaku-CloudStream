@@ -1,4 +1,4 @@
-﻿version = 1
+version = 2
 
 cloudstream {
     description = "Türkçe arayüzlü, yalnızca izinli kaynaklara yönelik eklenti altyapısı. Açık lisanslı test videosu içerir."

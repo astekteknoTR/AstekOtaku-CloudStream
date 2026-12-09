@@ -31,7 +31,6 @@ class AstekOtakuTestProvider : MainAPI() {
         }
         return listOf(newMovieSearchResponse(title, streamUrl, TvType.Movie) {
             this.posterUrl = "https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"
-            this.plot = "Blender Foundation tarafından CC BY 3.0 lisansıyla yayımlanan kısa film. Bu kayıt yalnızca oynatma ve kalite seçimi testi içindir."
             this.year = 2008
         })
     }

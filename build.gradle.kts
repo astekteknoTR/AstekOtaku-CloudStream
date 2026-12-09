@@ -35,7 +35,7 @@ subprojects {
     apply(plugin = "com.lagradost.cloudstream3.gradle")
 
     cloudstream {
-        setRepo(System.getenv("GITHUB_REPOSITORY") ?: "astekotaku/AstekOtaku-CloudStream")
+        setRepo(System.getenv("GITHUB_REPOSITORY") ?: "astekteknoTR/AstekOtaku-CloudStream")
     }
 
     android {
