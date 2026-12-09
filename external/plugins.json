@@ -66,5 +66,46 @@
     "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/external/WioAnime.cs3?v=6db986b2f8f9",
     "fileSize": 2441219,
     "fileHash": "sha256-6db986b2f8f9d38e6c74deb4e56529c8351054818994ce8d34a9a6d3296d9c3f"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp",
+    "fileHash": "sha256-57a8c758aa1f5c252a97ddbc8cf6754bc1d8f6327550245e8424d708bfd84670",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/astekteknoTR/AstekOtaku-CloudStream",
+    "fileSize": 17492,
+    "status": 3,
+    "language": "tr",
+    "authors": [
+      "AstekOtaku"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "AstekOtaku",
+    "description": "AstekOtaku için izinli kaynak birleştiricisi. Mevcut kaynak açık lisanslı oynatma testidir.",
+    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/AstekOtaku.cs3?v=57a8c758aa1f",
+    "name": "AstekOtaku"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.now&sz=%size%",
+    "fileHash": "sha256-66c941a5d408883fc8e91d4b175dd687f36140ed374b82bbbe16046b06bf216e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/astekteknoTR/AstekOtaku-CloudStream",
+    "fileSize": 38280,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "keyiflerolsun",
+      "nikyokki"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 12,
+    "internalName": "FullHDFilmizlesene",
+    "description": "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin.",
+    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/FullHDFilmizlesene.cs3?v=66c941a5d408",
+    "name": "FullHDFilmizlesene"
   }
 ]
