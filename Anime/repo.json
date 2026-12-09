@@ -3,8 +3,8 @@
   "description": "AstekOtaku TR · Türkçe anime ve film eklentileri",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/catalogs/plugins.json?v=e3f0bdd348f8"
+    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/catalogs/plugins.json?v=6"
   ],
   "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp",
-  "version": 5
+  "version": 6
 }
