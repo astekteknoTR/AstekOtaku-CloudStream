@@ -1,0 +1,16 @@
+﻿.DS_Store
+Thumbs.db
+.gradle/
+.gradle-home/
+.local-sdk/
+.sdk-extract/
+commandlinetools-win.zip
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+.env
+.env.*
+secrets.*
+.android-home/

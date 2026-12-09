@@ -1,0 +1,8 @@
+﻿{
+  "name": "AstekOtaku TR",
+  "description": "Türkçe CloudStream eklentileri; izinli kaynaklar ve CC BY 3.0 test videosu.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/AstekOtaku-CloudStream/builds/plugins.json"
+  ]
+}
