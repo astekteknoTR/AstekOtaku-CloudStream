@@ -54,9 +54,17 @@ jobs:
           external_path = Path("external/plugins.json")
           external = json.loads(external_path.read_text(encoding="utf-8-sig")) if external_path.exists() else []
           merged = {item["internalName"]: item for item in external + compiled}
-          index.write_text(json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          for item in merged.values():
+              digest = item.get("fileHash", "").removeprefix("sha256-")
+              if digest and item["url"].startswith("https://raw.githubusercontent.com/" + os.environ["GITHUB_REPOSITORY"] + "/"):
+                  item["url"] = item["url"].split("?")[0] + "?v=" + digest[:12]
+          payload = json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + "\n"
+          index.write_text(payload, encoding="utf-8")
+          catalog = Path("release/catalogs/plugins.json")
+          catalog.parent.mkdir(parents=True, exist_ok=True)
+          catalog.write_text(payload, encoding="utf-8")
           manifest = json.loads(Path("repo.json").read_text(encoding="utf-8-sig"))
-          manifest["pluginLists"] = [f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/builds/plugins.json"]
+          # Preserve the versioned catalog URL in the public manifest.
           Path("release/repo.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           PY
           test -n "$(find release -maxdepth 1 -name '*.cs3' -print -quit)"
