@@ -49,6 +49,12 @@ jobs:
           python - <<'PY'
           import json, os
           from pathlib import Path
+          index = Path("release/plugins.json")
+          compiled = json.loads(index.read_text(encoding="utf-8-sig"))
+          external_path = Path("external/plugins.json")
+          external = json.loads(external_path.read_text(encoding="utf-8-sig")) if external_path.exists() else []
+          merged = {item["internalName"]: item for item in external + compiled}
+          index.write_text(json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           manifest = json.loads(Path("repo.json").read_text(encoding="utf-8-sig"))
           manifest["pluginLists"] = [f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/builds/plugins.json"]
           Path("release/repo.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
