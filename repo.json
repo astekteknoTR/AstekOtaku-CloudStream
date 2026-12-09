@@ -3,11 +3,11 @@
   "description": "Kiraz çiçeklerinin altında, her hikâye yeni bir dünya. 💐",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/catalogs/plugins.json?v=6",
+    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/catalogs/plugins.json?v=8",
     "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/catalogs/bigbull-plugins.json"
   ],
   "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp",
-  "timestamp": 1796817600,
-  "lastUpdated": 1796817600,
-  "version": 7
+  "timestamp": 1796821320,
+  "lastUpdated": 1796821320,
+  "version": 8
 }
