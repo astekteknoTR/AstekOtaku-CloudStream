@@ -1,2 +1,3 @@
-﻿rootProject.name = "AstekOtaku-CloudStream"
+rootProject.name = "AstekOtaku-CloudStream"
 include("AstekOtakuTest")
+include("AstekOtaku")

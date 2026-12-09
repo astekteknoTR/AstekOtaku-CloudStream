@@ -1,4 +1,4 @@
-﻿import com.android.build.gradle.BaseExtension
+import com.android.build.gradle.BaseExtension
 import com.lagradost.cloudstream3.gradle.CloudstreamExtension
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
@@ -51,6 +51,19 @@ subprojects {
         }
     }
 
+    val providerDirectories = if (project.name == "AstekOtaku") {
+        rootProject.file("providers").listFiles()?.filter { it.isDirectory }.orEmpty()
+    } else {
+        listOf(rootProject.file("providers/${project.name}"))
+    }
+    providerDirectories
+        .map { it.resolve("src/main/kotlin") }
+        .filter { it.isDirectory }
+        .forEach { sourceDirectory ->
+            android {
+                sourceSets.getByName("main").java.srcDir(sourceDirectory)
+            }
+        }
     tasks.withType<KotlinJvmCompile> {
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_1_8)

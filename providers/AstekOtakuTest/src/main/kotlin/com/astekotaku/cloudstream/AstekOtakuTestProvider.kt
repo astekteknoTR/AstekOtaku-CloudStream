@@ -14,9 +14,11 @@ import com.lagradost.cloudstream3.utils.newExtractorLink
  * The HLS master playlist exposes the real renditions; CloudStream/ExoPlayer
  * can switch among the qualities declared by the source without invented URLs.
  */
-class AstekOtakuTestProvider : MainAPI() {
+class AstekOtakuTestProvider(
+    providerName: String = "AstekOtaku TR - Açık Lisans Testi",
+) : MainAPI() {
     override var mainUrl = "https://test-streams.mux.dev/"
-    override var name = "AstekOtaku TR - Açık Lisans Testi"
+    override var name = providerName
     override var lang = "tr"
     override val supportedTypes = setOf(TvType.Movie)
     override val hasMainPage = false

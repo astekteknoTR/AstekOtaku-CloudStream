@@ -30,3 +30,17 @@ CloudStream'e eklenecek manifest adresi:
 ## Android / Android TV
 
 Modül `minSdk 21`, `compileSdk 35`, Java 8 bytecode kullanır ve CloudStream'in kendi oynatıcısına akış verir; özel dokunmatik arayüz gerektirmez. Android TV'de gerçek cihaz doğrulaması, CloudStream uygulamasına repo ekleyip test videosunu açmayı gerektirir; bu çalışma ortamında Android/TV cihazı yoktur.
+
+
+## Coklu saglayici mimarisi
+
+Bu depo, [WioAnime](https://github.com/Wiojelt/WioAnime) deposundaki birlestirici ana eklenti ve ayri kurulabilen saglayici eklentileri desenini mimari referans olarak kullanir. WioAnime'nin `.cs3` dosyalari veya saglayici kodlari kopyalanmamistir. Incelenen WioAnime dalinda Kotlin kaynak kodu ve lisans dosyasi bulunmadigindan yalnizca herkese acik depo yapisi ve README aciklamasi incelenmistir.
+
+- `AstekOtaku` ana eklentisi, `AstekOtakuSourceRegistry` icindeki izinli kaynaklari tek CloudStream arama saglayicisinda birlestirir. Eklenti ayarlarindaki onay kutulari her kaynagi ayri ayri acar/kapatir. Bir kaynagin hata vermesi digerlerinin aramasini durdurmaz.
+- Her kaynak bagimsiz Gradle modulu ve `@CloudstreamPlugin` giris sinifi olarak paketlenir. Her modulun kendi `.cs3`, `version`, aciklama ve `iconUrl` metadata'si vardir. Saglayici sinifi `providers/<ModuleName>/src/main/kotlin` altinda yer alir; ana modul bu dizinleri de ekler ve registry'deki kaynaklari kaydeder.
+- Yeni saglayici eklemek icin modulu `settings.gradle.kts` dosyasina ekleyin, API sinifini `providers/<ModuleName>/src/main/kotlin` altina koyun, modul plugin girisini ve `build.gradle.kts` metadata'sini ekleyin, ayni API sinifini `AstekOtakuSourceRegistry`'ye kaydedin.
+- GitHub Actions `make makePluginsJson` ile tum modulleri derler, `.cs3` dosyalarini ve metadata indeksini mevcut `builds` dalinda yayinlar. Mevcut repo adresi degismez.
+
+### Kaynak ve lisans kurali
+
+Registry'de su anda yalnizca CC BY 3.0 lisansli Big Buck Bunny oynatma testi bulunur; bu bir anime katalog veya stream saglayicisi degildir. Ana eklenti kaynagin sagladigi altyazi, dublaj, sezon, bolum ve kalite bilgilerini aynen aktarir; test kaynaginda olmayan anime, Turkce altyazi veya dublaj uydurmaz. Yeni anime kaynagi ancak katalog/video dagitim izni ve eklenti kodu icin yeniden dagitim lisansi dogrulandiktan sonra eklenmelidir.
