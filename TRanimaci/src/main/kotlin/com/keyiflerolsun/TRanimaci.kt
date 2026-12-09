@@ -18,7 +18,7 @@ class TRanimaci : MainAPI() {
     override var sequentialMainPageScrollDelay = 500L
 
     override val mainPage = mainPageOf(
-        "${mainUrl}/en/yeni"      to "Yeni Bölümler",
+        "${mainUrl}/yeni"      to "Yeni Bölümler",
         "${mainUrl}/anime"     to "Tüm Animeler",
         "${mainUrl}/populer"   to "Popüler",
         "${mainUrl}/kategori/aksiyon-anime" to "Aksiyon",
@@ -36,35 +36,48 @@ class TRanimaci : MainAPI() {
         // Ayni sonuclari filtreleyelim
         val distinctHome = home.distinctBy { it.url }
 
-        return newHomePageResponse(request.name, distinctHome, distinctHome.isNotEmpty())
+        return newHomePageResponse(request.name, distinctHome, false)
     }
 
     private fun Element.toMainPageResult(): SearchResponse? {
-        val href = this.attr("href")
-        if (!href.startsWith("/anime/") && !href.startsWith(mainUrl + "/anime/")) return null
-        val imgEl = this.selectFirst("img") ?: return null
-        
-        var imgUrl = imgEl.attr("src")
-        // Check next image format
-        if (imgUrl.contains("/_next/image?url=")) {
-            imgUrl = java.net.URLDecoder.decode(imgUrl.substringAfter("url=").substringBefore("&"), "UTF-8")
-        }
-        if (!imgUrl.startsWith("http")) {
-            imgUrl = "$mainUrl$imgUrl"
-        }
-        
-        val title = imgEl.attr("alt") ?: return null
-        if (title.isBlank()) return null
-        
-        val fullHref = if (href.startsWith("http")) href else "$mainUrl$href"
+        val href = attr("href").trim()
+        if (href.isBlank()) return null
+        val uri = runCatching { java.net.URI(mainUrl + "/").resolve(href) }.getOrNull() ?: return null
+        if (uri.host?.removePrefix("www.") != "tranimaci.com") return null
+        val slug = uri.path.trim('/').split('/').let { parts ->
+            when {
+                parts.size == 2 && parts[0] == "anime" -> parts[1]
+                parts.size == 3 && parts[0] in listOf("tr", "en") && parts[1] == "anime" -> parts[2]
+                else -> null
+            }
+        }?.takeIf { it.isNotBlank() } ?: return null
 
-        return newAnimeSearchResponse(title, fullHref, TvType.Anime) {
-            this.posterUrl = imgUrl
+        val img = selectFirst("img")
+        val title = sequenceOf(
+            selectFirst("h2, h3, h4")?.text(),
+            img?.attr("alt"),
+            attr("title"),
+            attr("aria-label")
+        ).mapNotNull { it?.trim()?.takeIf { value -> value.isNotBlank() } }
+            .firstOrNull { !it.equals("image", true) && !it.equals("poster", true) }
+            ?: slug.replace('-', ' ')
+
+        val poster = sequenceOf(img?.attr("data-src"), img?.attr("src"))
+            .mapNotNull { it?.trim()?.takeIf { value -> value.isNotBlank() && !value.startsWith("data:") } }
+            .firstOrNull()?.let { value ->
+                val decoded = if (value.contains("/_next/image?url=")) {
+                    runCatching { java.net.URLDecoder.decode(value.substringAfter("url=").substringBefore("&"), "UTF-8") }.getOrDefault(value)
+                } else value
+                runCatching { java.net.URI(mainUrl + "/").resolve(decoded).toString() }.getOrNull()
+            }
+
+        return newAnimeSearchResponse(title, "$mainUrl/anime/$slug", TvType.Anime) {
+            this.posterUrl = poster
         }
     }
 
     override suspend fun search(query: String): List<SearchResponse> {
-        val url = "$mainUrl/arama?q=$query"
+        val url = "$mainUrl/arama?q=${java.net.URLEncoder.encode(query, "UTF-8")}"
         val document = app.get(url).document
 
         return document.select("a").mapNotNull { it.toMainPageResult() }.distinctBy { it.url }
