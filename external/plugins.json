@@ -132,24 +132,24 @@
     "name": "AnimeciX"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/TRanimaci.cs3",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=%size%",
+    "fileHash": "sha256-d9c4f016ac831d2230f4a3330d6c9d7565548aa8682a39100b882c90b89f490b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/astekteknoTR/AstekOtaku-CloudStream",
+    "fileSize": 18530,
     "status": 1,
-    "version": 19,
-    "name": "TRanimaci",
-    "internalName": "TRanimaci",
+    "language": "tr",
     "authors": [
       "keyiflerolsun",
       "patr0n"
     ],
-    "description": "TRanimeci - Türkiye'nin Online Anime izleme sitesi.",
-    "fileSize": 16863,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
-    "language": "tr",
     "tvTypes": [
       "Anime"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-c48bc5c8042edfd196d31c55a28c53d98a892777e624bccdacdce79c888b069c"
+    "version": 20,
+    "internalName": "TRanimaci",
+    "description": "TRanimeci - Türkiye'nin Online Anime izleme sitesi.",
+    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/builds/TRanimaci.cs3?v=d9c4f016ac83",
+    "name": "TRanimaci"
   }
 ]

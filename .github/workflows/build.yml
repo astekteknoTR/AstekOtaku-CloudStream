@@ -32,6 +32,11 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
 
+      - name: TRanimaci public catalog diagnostic
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python3 TRanimaci/catalog_diagnostic.py
+
       - name: Build .cs3 and generate plugin index
         run: |
           chmod +x ./gradlew
