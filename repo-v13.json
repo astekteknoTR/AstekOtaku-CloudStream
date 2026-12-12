@@ -1,0 +1,10 @@
+{
+  "name": "AstekOtaku TR",
+  "description": "🌸 Kiraz çiçeklerinin altında, her hikâye yeni bir dünya.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/catalogs/merged-v12.json"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp",
+  "version": 13
+}
