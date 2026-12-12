@@ -1,12 +1,10 @@
 {
   "name": "AstekOtaku TR",
-  "description": "Kiraz çiçeklerinin altında, her hikâye yeni bir dünya. 💐",
+  "description": "Kiraz çiçeklerinin altında, her hikâye yeni bir dünya. 💐 | Katalog: PT Nuvio Türkçe (ptmy53)",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/plugins.json?v=9"
+    "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/plugins.json"
   ],
   "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp",
-  "timestamp": 1797050000,
-  "lastUpdated": 1797050000,
-  "version": 9
+  "version": 10
 }
