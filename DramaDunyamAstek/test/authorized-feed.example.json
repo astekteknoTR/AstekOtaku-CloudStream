@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "series": [
+    {
+      "id": "fictional-test",
+      "title": "Örnek Dizi (test)",
+      "description": "Tamamen yapay test verisi. Gerçek yayın değildir.",
+      "poster": "https://media.example.test/poster.jpg",
+      "categories": [
+        "Romance"
+      ],
+      "metadataAuthorized": true,
+      "permissionRef": "TEST-ONLY",
+      "episodes": [
+        {
+          "id": "ep1",
+          "number": 1,
+          "title": "1. Bölüm",
+          "sources": [
+            {
+              "url": "https://media.example.test/test.mp4",
+              "audio": "tr",
+              "height": 720,
+              "permissionRef": "TEST-ONLY",
+              "playbackAuthorized": true,
+              "access": "public",
+              "drm": false,
+              "subtitles": [
+                {
+                  "url": "https://media.example.test/test.vtt",
+                  "language": "tr",
+                  "permissionRef": "TEST-ONLY",
+                  "playbackAuthorized": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "type": "AsianDrama",
+      "aliases": [
+        "Fictional Test"
+      ]
+    }
+  ]
+}
