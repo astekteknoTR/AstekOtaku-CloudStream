@@ -1,0 +1,35 @@
+name: Build ArsivTR (no publish)
+
+# Yalnızca derler ve dosyayı Actions çıktısı olarak saklar. Depoya yazma izni yoktur.
+on:
+  push:
+    branches: [arsivtr]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v4.0.4
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Build ArsivTR.cs3
+        run: |
+          chmod +x ./gradlew
+          ./gradlew --no-daemon :ArsivTR:make
+          test -s ArsivTR/build/ArsivTR.cs3
+          unzip -l ArsivTR/build/ArsivTR.cs3
+          sha256sum ArsivTR/build/ArsivTR.cs3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArsivTR
+          path: ArsivTR/build/ArsivTR.cs3
+          if-no-files-found: error
