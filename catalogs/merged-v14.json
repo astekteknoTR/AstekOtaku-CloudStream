@@ -1136,7 +1136,7 @@
     "name": "Ddizi"
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DDizi - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DDizi%20-%20Latte.cs3",
     "status": 1,
     "version": 4,
     "name": "DDizi - Latte",
@@ -1548,7 +1548,7 @@
     "name": "Dizifon"
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DiziFun - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DiziFun%20-%20Latte.cs3",
     "status": 1,
     "version": 5,
     "name": "DiziFun - Latte",
@@ -1855,15 +1855,15 @@
   {
     "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalGuncel.cs3",
     "status": 1,
-    "version": 8,
+    "version": 9,
     "name": "DiziPalGuncel",
     "internalName": "DiziPalGuncel",
     "authors": [
       "NeO"
     ],
     "description": "Dizipal Orijinal / Güncel — yabancı dizi ve film izle",
-    "fileHash": "sha256-46059bf14021ec2c260ce4b6c9e51224c9cee3730ae7c442ca177e81619e00fa",
-    "fileSize": 49767,
+    "fileHash": "sha256-4d5a5e61364b0673de4bb957185ab664e056f9a9d4e78c82afbcc1f94b996b85",
+    "fileSize": 49722,
     "repositoryUrl": "https://github.com/neoser1984/neowatch",
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal1595.com&sz=%size%",
     "language": "tr",
@@ -1898,7 +1898,7 @@
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPalOriginal.cs3",
     "status": 1,
-    "version": 117,
+    "version": 118,
     "name": "DiziPalOriginal",
     "internalName": "DiziPalOriginal",
     "authors": [
@@ -1906,8 +1906,8 @@
       "muratcesmecioglu"
     ],
     "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
-    "fileHash": "sha256-a0c38e71692f4c8d016816162594c63fd8986b455963df783908a9563a71b8e4",
-    "fileSize": 44410,
+    "fileHash": "sha256-faa77d3eb220830710226352ef6d5fdb0d723fa7cd9b7f006fc70c149695d84c",
+    "fileSize": 46784,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
     "language": "tr",
@@ -2808,7 +2808,7 @@
     "name": "FullHDFilm"
   },
   {
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/FullHDFilmİzlede.cs3",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/FullHDFilm%C4%B0zlede.cs3",
     "status": 1,
     "version": 5,
     "name": "FullHDFilmİzlede",
@@ -2868,7 +2868,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/GoFilmIzle - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/GoFilmIzle%20-%20Latte.cs3",
     "status": 1,
     "version": 3,
     "name": "GoFilmIzle - Latte",
@@ -3040,15 +3040,15 @@
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/HDFilmizle.cs3",
     "status": 1,
-    "version": 28,
+    "version": 31,
     "name": "HDFilmizle",
     "internalName": "HDFilmizle",
     "authors": [
       "ByAyzen"
     ],
     "description": "En yeni ve popüler filmleri 1080p kalitesinde Türkçe dublaj altyazılı izle. Aksiyon, macera, komedi, dram ve daha fazlası film izle sayfamızda. Kaynak açılamazsa eşleşen film için HDFilmCehennemi yedeğini kullanır.",
-    "fileHash": "sha256-cc2c031912669d91547309f02c009ef5844bc766db04981a91c8dbbbe6e9ba8b",
-    "fileSize": 72092,
+    "fileHash": "sha256-1e0b08b830983596f7c76e4606a198bd4b31c7bc96c35ed3f2f753d0aede5152",
+    "fileSize": 63379,
     "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hdfilmizle.life/rally-caps/&size=128",
     "language": "tr",
@@ -3143,15 +3143,15 @@
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/InatBox.cs3",
     "status": 1,
-    "version": 60,
+    "version": 61,
     "name": "InatBox",
     "internalName": "InatBox",
     "authors": [
       "Dr.Octagon"
     ],
     "description": "Güncel sunucu protokolü, saat eşitleme ve uygulamayla uyumlu yayın adresi çözümleme desteği.",
-    "fileHash": "sha256-b1fe6be9a8bf5468e6c51c6bb0898802ef04d8619b7c6c9bb31ff9d2881bf2f7",
-    "fileSize": 49467,
+    "fileHash": "sha256-eab5396f2e61b96f39720115f36c7b8579bfb0f6e15c7a7c29bcc1465e266a62",
+    "fileSize": 49553,
     "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
     "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
     "language": "tr",
@@ -3331,7 +3331,7 @@
     "name": "KanalD"
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/KICK Türkiye - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/KICK%20T%C3%BCrkiye%20-%20Latte.cs3",
     "status": 1,
     "version": 3,
     "name": "KICK Türkiye - Latte",
@@ -3899,7 +3899,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/Müzik TV ve Radyo - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/M%C3%BCzik%20TV%20ve%20Radyo%20-%20Latte.cs3",
     "status": 1,
     "version": 3,
     "name": "Müzik TV ve Radyo - Latte",
@@ -3940,7 +3940,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/myway TV - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/myway%20TV%20-%20Latte.cs3",
     "status": 1,
     "version": 3,
     "name": "myway TV - Latte",
@@ -4269,7 +4269,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/powerboard Dizi - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/powerboard%20Dizi%20-%20Latte.cs3",
     "status": 1,
     "version": 6,
     "name": "powerboard Dizi - Latte",
@@ -5396,15 +5396,15 @@
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/Turkdizileri.cs3",
     "status": 1,
-    "version": 34,
+    "version": 35,
     "name": "Turkdizileri",
     "internalName": "Turkdizileri",
     "authors": [
       "ByAyzen"
     ],
     "description": "TRT1, Showtv, Kanal D ve daha fazla site tek bir eklentide birleşiyor.",
-    "fileHash": "sha256-b29876955e08a76d88f3421972ee8d1af5f1b581963439ed09ea3cf4906feb2b",
-    "fileSize": 166809,
+    "fileHash": "sha256-98166724944c1a818c85c41d3c3e67cd974d7fb943e9ed53bdb4dcaf585444e2",
+    "fileSize": 166398,
     "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
     "iconUrl": "https://i.imgur.com/Cff8v6J.png",
     "language": "tr",
@@ -5414,7 +5414,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/Tv Bahçesi - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/Tv%20Bah%C3%A7esi%20-%20Latte.cs3",
     "status": 1,
     "version": 3,
     "name": "Tv Bahçesi - Latte",
@@ -5512,25 +5512,6 @@
     "language": "en",
     "tvTypes": [
       "Live"
-    ],
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/UgurFilm.cs3",
-    "status": 1,
-    "version": 38,
-    "name": "UgurFilm",
-    "internalName": "UgurFilm",
-    "authors": [
-      "kraptor"
-    ],
-    "description": "UğurFilm arşivi. Kaynak açılamazsa eşleşen film için HDFilmCehennemi yedeğini kullanır.",
-    "fileHash": "sha256-d22be7cb7bcbc9977db948375c8fc4c588c40f2ed56cd8a250b2fe6bf03adff2",
-    "fileSize": 46812,
-    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
-    "language": "tr",
-    "tvTypes": [
-      "Movie"
     ],
     "apiVersion": 1
   },
@@ -5680,7 +5661,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/WebDramaTurkey - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/WebDramaTurkey%20-%20Latte.cs3",
     "status": 1,
     "version": 3,
     "name": "WebDramaTurkey - Latte",
@@ -5805,7 +5786,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/WFilmİzle.cs3",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/WFilm%C4%B0zle.cs3",
     "status": 1,
     "version": 7,
     "name": "WFilmİzle",
@@ -6099,7 +6080,7 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/YouTube Özel - Latte.cs3",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/YouTube%20%C3%96zel%20-%20Latte.cs3",
     "status": 1,
     "version": 1,
     "name": "YouTube Özel - Latte",
@@ -6180,26 +6161,5 @@
     "description": "ZipFilmizle Türkçe dublaj ve altyazılı film arşivi",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/4febe9e176f0ea2d470398fc543959c7dae28283/ZipFilmizle.cs3",
     "name": "ZipFilmizle"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/plugins/ArsivTR.cs3?v=6a6e766c2671",
-    "status": 3,
-    "version": 1,
-    "name": "ArsivTR",
-    "internalName": "ArsivTR",
-    "authors": [
-      "AstekOtaku"
-    ],
-    "description": "Internet Archive'daki açık lisanslı Türkçe ders videoları ve belgeseller. Yalnızca yayıncısı doğrulanan içerikler oynatılır.",
-    "fileSize": 36095,
-    "repositoryUrl": "https://github.com/astekteknoTR/AstekOtaku-CloudStream",
-    "language": "tr",
-    "tvTypes": [
-      "TvSeries",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/astekteknoTR/AstekOtaku-CloudStream/main/assets/astekotaku-logo.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-6a6e766c26719ed839e6355fa7c49fb82381e85d12de616216a52ac02343680a"
   }
 ]
