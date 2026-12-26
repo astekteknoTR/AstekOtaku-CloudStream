@@ -13,6 +13,6 @@ configure<CloudstreamExtension> {
 
 dependencies {
     // Uygulamanın içinde zaten var; eklentiye paketlenmez.
-    "compileOnly"("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
+    "compileOnly"("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.1")
     "compileOnly"("com.fasterxml.jackson.core:jackson-databind:2.13.1")
 }
